@@ -152,11 +152,6 @@ swiggyvoice/
 Building SwiggyVoice as part of the Swiggy Builders Club program.
 
 - GitHub: [@PriyanshuAgarwal27](https://github.com/PriyanshuAgarwal27)
-- Location: Surat, Gujarat, India
-
----
-
-## License
-
-MIT
-# swiggyvoice
+- Location: Pune, Maharastra, India
+- Linkedin: https://www.linkedin.com/in/priyanshu-agarwal-356617185/
+- Current Company: Deutsche Bank
